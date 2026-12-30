@@ -4,7 +4,7 @@ A Snake game that teaches itself to play using **Q-learning**, a reinforcement l
 
 At the start the snake knows nothing and crashes straight away. After 1,000 practice games it eats **about 20 apples per game, compared with 0.14** for a snake that moves randomly.
 
-🔗 Watch it play on Kaggle: [View the notebook](https://www.kaggle.com/code/mrshaidary/q-learning-snake)
+🔗 **Watch it play on Kaggle:** [View the notebook](https://www.kaggle.com/code/mrshaidary/q-learning-snake)
 
 ![Q-learning on Snake](chart.png)
 
